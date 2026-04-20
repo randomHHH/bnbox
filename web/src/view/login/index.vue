@@ -79,7 +79,7 @@
                   >登 录</el-button
                 >
               </el-form-item>
-              <el-form-item v-if="isDev" class="mb-6">
+              <!-- <el-form-item v-if="isDev" class="mb-6">
                 <el-button
                   class="shadow shadow-active h-11 w-full"
                   type="primary"
@@ -87,7 +87,7 @@
                   @click="checkInit"
                   >前往初始化</el-button
                 >
-              </el-form-item>
+              </el-form-item> -->
             </el-form>
           </div>
         </div>
@@ -191,7 +191,7 @@
   const loginForm = ref(null)
   const picPath = ref('')
   const loginFormData = reactive({
-    username: 'admin',
+    username: '',
     password: '',
     captcha: '',
     captchaId: '',

@@ -16,4 +16,10 @@ func initBizRouter(routers ...*gin.RouterGroup) {
 	publicGroup := routers[1]
 
 	holder(publicGroup, privateGroup)
+	{
+		bnboxRouter := router.RouterGroupApp.Bnbox
+		bnboxRouter.InitAgentUserRouter(privateGroup, publicGroup)
+		bnboxRouter.InitCustomerUserRouter(privateGroup, publicGroup)
+		bnboxRouter.InitDeviceRouter(privateGroup, publicGroup)
+	}
 }

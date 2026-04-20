@@ -1337,19 +1337,20 @@
   }
 
   const getOnlineSkills = async () => {
-    onlineLoading.value = true
-    const res = await getShopPluginList({
-      page: onlineSearchInfo.page,
-      pageSize: onlineSearchInfo.pageSize,
-      category: 6,
-      name: onlineSearchInfo.name || undefined,
-      updateTime: 1
-    })
-    if (res.code === 0) {
-      onlineSkillList.value = res.data.list
-      onlineTotal.value = res.data.total
-    }
-    onlineLoading.value = false
+    return
+    // onlineLoading.value = true
+    // const res = await getShopPluginList({
+    //   page: onlineSearchInfo.page,
+    //   pageSize: onlineSearchInfo.pageSize,
+    //   category: 6,
+    //   name: onlineSearchInfo.name || undefined,
+    //   updateTime: 1
+    // })
+    // if (res.code === 0) {
+    //   onlineSkillList.value = res.data.list
+    //   onlineTotal.value = res.data.total
+    // }
+    // onlineLoading.value = false
   }
 
   const searchOnlineSkills = () => {

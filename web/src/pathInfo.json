@@ -1,5 +1,11 @@
 {
   "/src/view/about/index.vue": "About",
+  "/src/view/bnbox/agentUser/agentUser.vue": "AgentUser",
+  "/src/view/bnbox/agentUser/agentUserForm.vue": "AgentUserForm",
+  "/src/view/bnbox/customerUser/customerUser.vue": "CustomerUser",
+  "/src/view/bnbox/customerUser/customerUserForm.vue": "CustomerUserForm",
+  "/src/view/bnbox/device/device.vue": "Device",
+  "/src/view/bnbox/device/deviceForm.vue": "DeviceForm",
   "/src/view/dashboard/components/banner.vue": "Banner",
   "/src/view/dashboard/components/card.vue": "Card",
   "/src/view/dashboard/components/charts-content-numbers.vue": "ChartsContentNumbers",

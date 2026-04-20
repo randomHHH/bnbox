@@ -40,9 +40,9 @@
             <gva-chart :type="4" />
           </gva-card>
 
-          <gva-card title="最新插件">
+          <!-- <gva-card title="最新插件">
             <gva-plugin-table />
-          </gva-card>
+          </gva-card> -->
 
           <gva-card title="最新更新">
             <gva-table />
